@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard Admin — MebelKu</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+<div class="admin-wrap">
+
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="sidebar-brand">
+      <div class="icon"><i class="fas fa-couch"></i></div>
+      MebelKu
+    </div>
+    <div class="sb-section">Menu Utama</div>
+    <a class="sb-link aktif" href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+    <a class="sb-link" href="produk.html"><i class="fas fa-box-open"></i> Produk</a>
+    <a class="sb-link" href="kategori.html"><i class="fas fa-tags"></i> Kategori</a>
+    <a class="sb-link" href="pesanan.html"><i class="fas fa-truck"></i> Pesanan <span class="sb-badge">3</span></a>
+    <a class="sb-link" href="pengguna.html"><i class="fas fa-users"></i> Pengguna</a>
+    <a class="sb-link" href="pesan.html"><i class="fas fa-envelope"></i> Pesan Masuk <span class="sb-badge">2</span></a>
+    <hr class="sb-divider">
+    <a class="sb-link" href="../beranda.html"><i class="fas fa-store"></i> Lihat Toko</a>
+    <a class="sb-link" href="../auth/login.html" style="color:#f87171"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    <div class="sb-user">
+      <div class="sb-avatar">A</div>
+      <div>
+        <div class="sb-name">Administrator</div>
+        <div class="sb-role">admin@mebelku.id</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Konten -->
+  <div class="admin-content">
+
+    <div class="admin-topbar">
+      <div>
+        <h4>Dashboard</h4>
+        <div class="tgl">Selamat datang kembali, Administrator 🛋️</div>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <span class="tgl"><i class="fas fa-calendar me-1"></i>Senin, 17 Maret 2025</span>
+        <div class="sb-avatar">A</div>
+      </div>
+    </div>
+
+    <!-- Stat Cards -->
+    <div class="row g-3 mb-4">
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card">
+          <div><div class="stat-lbl">Pendapatan bulan ini</div><div class="stat-val">Rp 124 Jt</div><div class="stat-trend"><i class="fas fa-arrow-up me-1"></i>+18.5% bulan lalu</div></div>
+          <div class="stat-icon">💰</div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card hijau">
+          <div><div class="stat-lbl">Total pesanan</div><div class="stat-val">147</div><div class="stat-trend"><i class="fas fa-arrow-up me-1"></i>+12 pesanan baru</div></div>
+          <div class="stat-icon">📦</div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card amber">
+          <div><div class="stat-lbl">Total produk</div><div class="stat-val">313</div><div class="stat-trend"><i class="fas fa-arrow-up me-1"></i>+5 produk baru</div></div>
+          <div class="stat-icon">🛋️</div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card biru">
+          <div><div class="stat-lbl">Total pelanggan</div><div class="stat-val">2.841</div><div class="stat-trend"><i class="fas fa-arrow-up me-1"></i>+38 baru</div></div>
+          <div class="stat-icon">👥</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grafik penjualan per kategori -->
+    <div class="row g-3 mb-4">
+      <div class="col-lg-5">
+        <div style="background:#fff;border-radius:var(--radius-lg);border:1px solid var(--sand);padding:20px;height:100%">
+          <h5 style="font-family:'Playfair Display',serif;font-size:15px;color:var(--primary-d);margin-bottom:16px">Penjualan per Kategori</h5>
+          <div class="d-flex flex-column gap-3">
+            <div>
+              <div class="d-flex justify-content-between mb-1" style="font-size:12px"><span style="color:var(--dark)">🛏️ Kasur</span><span style="font-weight:600">38%</span></div>
+              <div style="height:7px;background:var(--sand);border-radius:4px"><div style="height:100%;background:var(--primary);border-radius:4px;width:38%"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between mb-1" style="font-size:12px"><span style="color:var(--dark)">🛋️ Sofa</span><span style="font-weight:600">28%</span></div>
+              <div style="height:7px;background:var(--sand);border-radius:4px"><div style="height:100%;background:var(--accent);border-radius:4px;width:28%"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between mb-1" style="font-size:12px"><span style="color:var(--dark)">🚪 Lemari</span><span style="font-weight:600">20%</span></div>
+              <div style="height:7px;background:var(--sand);border-radius:4px"><div style="height:100%;background:#8B6E5A;border-radius:4px;width:20%"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between mb-1" style="font-size:12px"><span style="color:var(--dark)">🪑 Meja</span><span style="font-weight:600">14%</span></div>
+              <div style="height:7px;background:var(--sand);border-radius:4px"><div style="height:100%;background:#C8956C;border-radius:4px;width:14%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div style="background:#fff;border-radius:var(--radius-lg);border:1px solid var(--sand);padding:20px">
+          <h5 style="font-family:'Playfair Display',serif;font-size:15px;color:var(--primary-d);margin-bottom:16px">Status Pesanan</h5>
+          <div class="row g-2 text-center">
+            <div class="col-3"><div style="background:var(--primary-l);border-radius:var(--radius);padding:14px 8px"><div style="font-size:1.5rem;font-weight:700;color:var(--primary)">3</div><div style="font-size:10px;color:var(--muted)">Menunggu</div></div></div>
+            <div class="col-3"><div style="background:#DBEAFE;border-radius:var(--radius);padding:14px 8px"><div style="font-size:1.5rem;font-weight:700;color:#1E40AF">8</div><div style="font-size:10px;color:var(--muted)">Dikonfirmasi</div></div></div>
+            <div class="col-3"><div style="background:#EDE9FE;border-radius:var(--radius);padding:14px 8px"><div style="font-size:1.5rem;font-weight:700;color:#5B21B6">12</div><div style="font-size:10px;color:var(--muted)">Diproses</div></div></div>
+            <div class="col-3"><div style="background:#D1FAE5;border-radius:var(--radius);padding:14px 8px"><div style="font-size:1.5rem;font-weight:700;color:#065F46">124</div><div style="font-size:10px;color:var(--muted)">Selesai</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabel pesanan terbaru -->
+    <div class="table-box">
+      <div class="table-box-hdr">
+        <h5>Pesanan Terbaru</h5>
+        <a href="pesanan.html" class="btn btn-outline btn-sm">Lihat semua</a>
+      </div>
+      <div class="table-responsive">
+        <table class="dt">
+          <thead>
+            <tr>
+              <th>Kode Pesanan</th>
+              <th>Pelanggan</th>
+              <th>Produk</th>
+              <th>Total</th>
+              <th>Metode</th>
+              <th>Status</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight:600;font-size:11px">ORD-MB-001</td>
+              <td><div class="user-chip"><div class="uavatar">BS</div>Budi Santoso</div></td>
+              <td style="color:var(--muted);font-size:11px">Spring Bed + Lemari</td>
+              <td style="color:var(--primary);font-weight:600">Rp 5.300.000</td>
+              <td style="font-size:11px">BCA</td>
+              <td><span class="badge-status badge-menunggu">Menunggu</span></td>
+              <td><a href="pesanan-detail.html" class="btn btn-outline btn-sm">Detail</a></td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;font-size:11px">ORD-MB-002</td>
+              <td><div class="user-chip"><div class="uavatar">SD</div>Sari Dewi</div></td>
+              <td style="color:var(--muted);font-size:11px">Sofa L-Shape Abu-abu</td>
+              <td style="color:var(--primary);font-weight:600">Rp 5.500.000</td>
+              <td style="font-size:11px">Mandiri</td>
+              <td><span class="badge-status badge-dikonfirmasi">Dikonfirmasi</span></td>
+              <td><a href="pesanan-detail.html" class="btn btn-outline btn-sm">Detail</a></td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;font-size:11px">ORD-MB-003</td>
+              <td><div class="user-chip"><div class="uavatar">AW</div>Anto Wijaya</div></td>
+              <td style="color:var(--muted);font-size:11px">Meja Makan Jati 4 Kursi</td>
+              <td style="color:var(--primary);font-weight:600">Rp 4.750.000</td>
+              <td style="font-size:11px">COD</td>
+              <td><span class="badge-status badge-diproses">Diproses</span></td>
+              <td><a href="pesanan-detail.html" class="btn btn-outline btn-sm">Detail</a></td>
+            </tr>
+            <tr>
+              <td style="font-weight:600;font-size:11px">ORD-MB-004</td>
+              <td><div class="user-chip"><div class="uavatar">MP</div>Maya Putri</div></td>
+              <td style="color:var(--muted);font-size:11px">Kasur Memory Foam 180×200</td>
+              <td style="color:var(--primary);font-weight:600">Rp 1.600.000</td>
+              <td style="font-size:11px">BNI</td>
+              <td><span class="badge-status badge-selesai">Selesai</span></td>
+              <td><a href="pesanan-detail.html" class="btn btn-outline btn-sm">Detail</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>
